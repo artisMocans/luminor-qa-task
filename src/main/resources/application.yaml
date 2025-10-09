@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: luminor-qa-task
+
+e2e:
+  clients:
+    base-url: https://www.imdb.com/
+
+cucumber:
+  glue: com.luminor.qa.e2e.steps
+
+selenide:
+  browser: chrome
+  browser-size: 1920x1080
+  headless: false
+  timeout: 10000
+  page-load-timeout: 30000
+  screenshots: true
+  reports-folder: build/reports/tests
+  save-page-source: false
+  reopen-browser-on-fail: false
